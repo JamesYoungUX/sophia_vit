@@ -1,0 +1,15 @@
+# pnpm-workspace.yaml
+# Defines the monorepo structure for Sophia
+# Includes all apps and shared packages
+
+packages:
+  # Application portals
+  - 'apps/admin'
+  - 'apps/app'
+  - 'apps/marketing'
+  - 'apps/api'
+
+  # Shared packages
+  - 'packages/ui'
+  - 'packages/types'
+  - 'packages/utils'
